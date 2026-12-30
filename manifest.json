@@ -1,0 +1,17 @@
+{
+  "name": "Où en es-tu avec ton ado ?",
+  "short_name": "Mon ado",
+  "description": "Six questions pour voir où tu en es avec ton ado.",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFF6F0",
+  "theme_color": "#FFF6F0",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
